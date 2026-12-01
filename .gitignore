@@ -1,0 +1,12 @@
+# macOS & Xcode/SwiftPM build artifacts
+.DS_Store
+.build/
+.swiftpm/
+
+# Sidecar build cache & optional extra reciter packs (uploaded to Releases)
+build/
+dist/
+
+# Compiled app bundle & DMG (uploaded to GitHub Releases)
+Notch Quran.app/
+Notch-Quran.dmg
