@@ -1,6 +1,6 @@
 # Notch Quran
 
-A 100% offline, ultra-lightweight native **macOS 14+** Quran player living seamlessly in your MacBook notch—with an expandable desktop reader window—built in Swift (SwiftUI, AppKit, AVFoundation).
+A 100% offline, ultra-lightweight native **macOS 14+** Quran player living seamlessly in your MacBook notch—with an expandable desktop reader window—built in Swift (SwiftUI, AppKit, AVFoundation). https://hamdan-fareed.github.io/notch-quran-website
 
 ## Features
 
